@@ -124,3 +124,6 @@ def feature_importance_by_column(pipeline):
 
     series = pd.Series(values, index=[original_column(n) for n in names]).groupby(level=0).sum()
     return (series / series.sum()).sort_values(ascending=False)
+
+
+   
